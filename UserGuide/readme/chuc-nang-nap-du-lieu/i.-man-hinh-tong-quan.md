@@ -22,7 +22,7 @@ Trong màn hình thao tác, chọn chức năng **“Nạp dữ liệu”** (<ma
 {% endstep %}
 {% endstepper %}
 
-<figure><img src="../../.gitbook/assets/màn hình chính nạp dữ liệu.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/màn hình chính chức năng.png" alt=""><figcaption></figcaption></figure>
 
 Sau khi chọn chức năng **“Nạp dữ liệu”**, hệ thống sẽ hiển thị màn hình nạp file.
 
