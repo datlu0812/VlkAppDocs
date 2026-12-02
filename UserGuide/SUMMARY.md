@@ -14,7 +14,7 @@
       * [Thông tin Phiếu nhập/xuất kho](readme/chuc-nang-them-moi-chung-tu/man-hinh-chuc-nang/thong-tin-phieu-nhap-xuat-kho.md)
       * [Thông tin Phiếu thu](readme/chuc-nang-them-moi-chung-tu/man-hinh-chuc-nang/thong-tin-phieu-thu.md)
       * [Thông tin Phiếu chi](readme/chuc-nang-them-moi-chung-tu/man-hinh-chuc-nang/thong-tin-phieu-chi.md)
-    * [Các chức năng bổ sung](readme/chuc-nang-them-moi-chung-tu/cac-chuc-nang-bo-sung.md)
+    * [Các chức năng bổ sung (Đang cập nhật)](readme/chuc-nang-them-moi-chung-tu/cac-chuc-nang-bo-sung.md)
   * [Chức năng Chứng từ kết chuyển](readme/chuc-nang-chung-tu-ket-chuyen.md)
   * [Chức năng chứng từ giá vốn xuất](readme/chuc-nang-chung-tu-gia-von-xuat.md)
   * [Chức năng chạy sổ](readme/chuc-nang-chay-so.md)
