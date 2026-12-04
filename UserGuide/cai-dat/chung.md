@@ -11,9 +11,16 @@ icon: arrows-spin
 
 ## <mark style="color:$primary;">Giới thiệu chức năng</mark>
 
-\- Chức năng **Cài đặt > Chung** hỗ trợ tùy chỉnh giao diện hiển thị, thiết lập múi giờ và quy tắc định dạng số/ngày tháng sao cho phù hợp với thói quen làm việc, bao gồm các mục chức năng cài đặt theo từng nhóm.
+\- Chức năng **Cài đặt > Chung** hỗ trợ tùy chỉnh giao diện hiển thị, thiết lập múi giờ và quy tắc định dạng số/ngày tháng sao cho phù hợp với thói quen làm việc, bao gồm các mục chức năng cài đặt theo từng nhóm:
 
-#### 1. Giao diện
+* [**Nhóm giao diện.**](chung.md#id-1.-nhom-giao-dien)
+* [**Nhóm ngôn ngữ & khu vực.**](chung.md#id-2.-ngon-ngu-and-khu-vuc)
+* [**Nhóm định dạng ngày giờ.**](chung.md#id-3.-dinh-dang-ngay-gio)
+* [**Nhóm định dạng số.**](chung.md#id-4-dinh-dang-so)
+
+## <mark style="color:$primary;">**Giới thiệu các nhóm chức năng**</mark>
+
+#### 1. Nhóm giao diện
 
 Giúp điều chỉnh cách hiển thị hình ảnh và chữ viết trên ứng dụng để tối ưu trải nghiệm nhìn:
 

@@ -19,6 +19,15 @@ icon: file
 
 \- Chức năng có thể tùy chỉnh cách đánh số chứng từ, thiết lập thông tin hóa đơn điện tử, quy định các điều kiện nhập liệu, thiết lập quy tắc tính thuế và thanh toán. Những thiết lập này giúp thống nhất quy trình lập chứng từ, hạn chế sai sót trong quá trình nhập liệu và phù hợp với quy trình quản lý của từng doanh nghiệp.
 
+&#x20;\- Cài đặt chứng từ được chia thành 4 nhóm:
+
+* [**Nhóm đánh số chứng từ.**](chung-tu.md#id-1.-nhom-danh-so-chung-tu)
+* [**Nhóm hóa đơn điện tử.**](chung-tu.md#id-2.-nhom-hoa-don-dien-tu)
+* [**Nhóm quy tắc nhập liệu.**](chung-tu.md#id-3.-nhom-quy-tac-nhap-lieu)
+* [**Nhóm thuế và thanh toán.**](chung-tu.md#id-4.-nhom-thue-va-thanh-toan)
+
+## <mark style="color:$primary;">Giới thiệu các nhóm chức năng</mark>
+
 #### 1. Nhóm đánh số chứng từ.
 
 \- Nhóm đánh số chứng từ cho phép thiết lập quy tắc tự động tạo số chứng từ, định dạng số chứng từ và cách sắp xếp chứng từ trên hệ thống.

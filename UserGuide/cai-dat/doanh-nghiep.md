@@ -17,6 +17,12 @@ Chức năng **cài đặt doanh nghiệp** cho phép thiết lập và quản l
 
 Các chức năng trong mục cài đặt doanh nghiệp được chia thành 3 nhóm chính:
 
+* [**Nhóm thông tin doanh nghiệp.**](doanh-nghiep.md#id-1.-nhom-thong-tin-doanh-nghiep)
+* [**Nhóm năm tài chính.**](doanh-nghiep.md#id-2.-nhom-nam-tai-chinh)
+* [**Nhóm tiện ích doanh nghiệp.**](doanh-nghiep.md#id-3.-nhom-tien-ich-doanh-nghiep)
+
+## <mark style="color:$primary;">Giới thiệu các nhóm chức năng</mark>
+
 #### 1. Nhóm thông tin doanh nghiệp
 
 Nhóm thông tin này dùng để khai báo các thông tin nhận diện và thông tin pháp lý của doanh nghiệp. Những thông tin được khai báo tại đây có thể được sử dụng để hiển thị trên chứng từ, sổ sách và báo cáo kế toán.

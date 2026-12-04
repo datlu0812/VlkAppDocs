@@ -52,7 +52,7 @@
   * [Chung](cai-dat/chung.md)
   * [Doanh nghiệp](cai-dat/doanh-nghiep.md)
   * [Chứng từ](cai-dat/chung-tu.md)
-  * [Nghiệp vụ (Đang cập nhật)](cai-dat/nghiep-vu-dang-cap-nhat.md)
+  * [Nghiệp vụ](cai-dat/nghiep-vu.md)
   * [Thông báo (Đang cập nhật)](cai-dat/thong-bao-dang-cap-nhat.md)
   * [Bảo mật (Đang cập nhật)](cai-dat/bao-mat-dang-cap-nhat.md)
   * [Hệ thống (Đang cập nhật)](cai-dat/he-thong-dang-cap-nhat.md)
