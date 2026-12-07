@@ -56,5 +56,9 @@ Cấu hình cách hiển thị số tiền, số lượng và các công thức 
 | **Làm tròn lên**             | Công tắc (On / Off)           | Áp dụng quy tắc làm tròn lên khi phần thập phân lớn hơn hoặc bằng 0.5.  |
 | **Làm tròn xuống**           | Công tắc (On / Off)           | Áp dụng quy tắc làm tròn xuống khi phần thập phân nhỏ hơn               |
 
-\- Sau khi điều chỉnh, cập nhật các chức năng cần phải thực hiện **Lưu** để hệ thống xác nhận sử dụng các chức năng vừa cập nhật. Ngoài ra có thể sử dụng chức năng **Đặt lại** để reset các chức năng về cài đặt mặc định của hệ thống.
+**Sau khi hoàn tất các thiết lập, thực hiện:**
 
+1. Kiểm tra lại toàn bộ thông tin đã cấu hình.
+2. Nếu xuất hiện thông báo Có thay đổi chưa lưu, cần lưu lại các thay đổi trước khi rời khỏi màn hình.![](../.gitbook/assets/image.png)
+3. Nhấn nút **Lưu** (<mark style="color:red;">**Phím tắt Ctrl + S**</mark>) ở góc dưới bên phải để ghi nhận các thiết lập.
+4. Khi muốn khôi phục các thông tin đã lưu trước đó, có thể sử dụng chức năng **Đặt lại** theo thiết kế của phần mềm.

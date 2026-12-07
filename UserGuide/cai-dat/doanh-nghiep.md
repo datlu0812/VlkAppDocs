@@ -102,3 +102,10 @@ Mục đích của chức năng: Quản lý và thiết lập thông tin chữ k
 #### Chức năng Tài khoản ngân hàng:
 
 Mục đích: Quản lý danh sách tài khoản ngân hàng mà doanh nghiệp đang sử dụng để phục vụ các nghiệp vụ thu tiền, chi tiền, thanh toán và theo dõi tiền gửi ngân hàng.
+
+**Sau khi hoàn tất các thiết lập, thực hiện:**
+
+1. Kiểm tra lại toàn bộ thông tin đã cấu hình.
+2. Nếu xuất hiện thông báo Có thay đổi chưa lưu, cần lưu lại các thay đổi trước khi rời khỏi màn hình.![](../.gitbook/assets/image.png)
+3. Nhấn nút **Lưu** (<mark style="color:red;">**Phím tắt Ctrl + S**</mark>) ở góc dưới bên phải để ghi nhận các thiết lập.
+4. Khi muốn khôi phục các thông tin đã lưu trước đó, có thể sử dụng chức năng **Đặt lại** theo thiết kế của phần mềm.

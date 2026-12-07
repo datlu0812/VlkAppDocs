@@ -53,7 +53,7 @@
   * [Doanh nghiệp](cai-dat/doanh-nghiep.md)
   * [Chứng từ](cai-dat/chung-tu.md)
   * [Nghiệp vụ](cai-dat/nghiep-vu.md)
-  * [Thông báo (Đang cập nhật)](cai-dat/thong-bao-dang-cap-nhat.md)
+  * [Thông báo](cai-dat/thong-bao.md)
   * [Bảo mật (Đang cập nhật)](cai-dat/bao-mat-dang-cap-nhat.md)
   * [Hệ thống (Đang cập nhật)](cai-dat/he-thong-dang-cap-nhat.md)
   * [Giới thiệu (Đang cập nhật)](cai-dat/gioi-thieu-dang-cap-nhat.md)

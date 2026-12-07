@@ -142,3 +142,9 @@ icon: file
 * <mark style="color:$danger;">Việc thay đổi các thiết lập có thể ảnh hưởng đến quá trình lập và xử lý chứng từ sau này. Vì vậy, nên kiểm tra kỹ trước khi lưu cấu hình.</mark>
 {% endhint %}
 
+**Sau khi hoàn tất các thiết lập, thực hiện:**
+
+1. Kiểm tra lại toàn bộ thông tin đã cấu hình.
+2. Nếu xuất hiện thông báo Có thay đổi chưa lưu, cần lưu lại các thay đổi trước khi rời khỏi màn hình.![](../.gitbook/assets/image.png)
+3. Nhấn nút **Lưu** (<mark style="color:red;">**Phím tắt Ctrl + S**</mark>) ở góc dưới bên phải để ghi nhận các thiết lập.
+4. Khi muốn khôi phục các thông tin đã lưu trước đó, có thể sử dụng chức năng **Đặt lại** theo thiết kế của phần mềm.
