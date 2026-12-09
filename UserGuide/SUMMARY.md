@@ -54,7 +54,7 @@
   * [Chứng từ](cai-dat/chung-tu.md)
   * [Nghiệp vụ](cai-dat/nghiep-vu.md)
   * [Thông báo](cai-dat/thong-bao.md)
-  * [Bảo mật (Đang cập nhật)](cai-dat/bao-mat-dang-cap-nhat.md)
+  * [Bảo mật](cai-dat/bao-mat.md)
   * [Hệ thống (Đang cập nhật)](cai-dat/he-thong-dang-cap-nhat.md)
   * [Giới thiệu (Đang cập nhật)](cai-dat/gioi-thieu-dang-cap-nhat.md)
 * [Sao lưu & Khôi phục kho dữ liệu](sao-luu-and-khoi-phuc-kho-du-lieu/README.md)
