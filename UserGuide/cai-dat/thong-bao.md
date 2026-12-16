@@ -25,9 +25,9 @@ icon: message
 
 &#x20;\- Màn hình Cài đặt thông báo được chia thành 3 nhóm chính:
 
-* Nhóm kênh thông báo.
-* Nhóm sự kiện nghiệp vụ.
-* Nhóm lịch nhắc và hiển thị
+* [**Nhóm kênh thông báo.**](thong-bao.md#id-1.-nhom-kenh-thong-bao)
+* [**Nhóm sự kiện nghiệp vụ.**](thong-bao.md#id-2.-nhom-su-kien-nghiep-vu)
+* [**Nhóm lịch nhắc và hiển thị.**](thong-bao.md#id-3.-nhom-lich-nhac-va-hien-thi)
 
 ## <mark style="color:$primary;">Giới thiệu các nhóm chức năng</mark>
 

@@ -29,11 +29,11 @@ icon: wrench-simple
 
 \- Màn hình cài đặt hệ thống được chia thành 5 nhóm chức năng chính:
 
-* Nhóm đồng bộ hóa.
-* Nhóm lưu trữ và sao lưu.
-* Nhóm chẩn đoán và nhật ký.
-* Nhóm khởi động và khay hệ thống.
-* Nhóm hiệu suất.
+* [**Nhóm đồng bộ hóa.**](he-thong.md#id-1.-nhom-dong-bo-hoa)
+* [**Nhóm lưu trữ và sao lưu.**](he-thong.md#id-2.-nhom-luu-tru-va-sao-luu)
+* [**Nhóm chẩn đoán và nhật ký.**](he-thong.md#id-3.-nhom-chan-doan-va-nhat-ky)
+* [**Nhóm khởi động và khay hệ thống.**](he-thong.md#id-4.-nhom-khoi-dong-va-khay-he-thong)
+* [**Nhóm hiệu suất.**](he-thong.md#id-5.-nhom-hieu-suat)
 
 ## <mark style="color:$primary;">Giới thiệu các nhóm chức năng</mark>
 

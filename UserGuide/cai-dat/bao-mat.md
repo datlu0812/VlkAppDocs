@@ -30,10 +30,10 @@ icon: shield
 
 \- Màn hình cài đặt bảo mật được chia thành 4 nhóm chính:
 
-* Nhóm mật khẩu.
-* Nhóm phiên đăng nhập.
-* Nhóm xác thực hai lớp.
-* Nhóm dữ liệu kế toán.
+* [**Nhóm mật khẩu.**](bao-mat.md#id-1.-nhom-mat-khau)
+* [**Nhóm phiên đăng nhập.**](bao-mat.md#id-2.-nhom-phien-dang-nhap)
+* [**Nhóm xác thực hai lớp.**](bao-mat.md#id-3.-nhom-xac-thuc-hai-lop)
+* [**Nhóm dữ liệu kế toán.**](bao-mat.md#id-4.-nhom-du-lieu-va-kiem-toan)
 
 ## <mark style="color:$primary;">Giới thiệu các nhóm chức năng</mark>
 
