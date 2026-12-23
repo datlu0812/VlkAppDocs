@@ -1,0 +1,50 @@
+name: Publish ANTSoft release notes
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/sync-release-notes.yml'
+      - 'scripts/*release*.mjs'
+  workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+
+concurrency:
+  group: gitbook-release-notes
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    if: github.repository == 'datlu0812/VlkAppDocs' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            UserGuide-Home
+            scripts
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Check formatting and installer verification
+        run: node --test scripts/release-notes.test.mjs
+      - name: Archive the verified installer and update GitBook
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_CHANNEL: ${{ vars.RELEASE_CHANNEL || 'dev' }}
+          RELEASE_API: ${{ vars.RELEASE_API || 'https://api-dev.vlkgroup.com.vn' }}
+        run: node scripts/sync-release.mjs --publish
+      - name: Commit only the release page
+        run: |
+          git add -- UserGuide-Home/README.md
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'docs: update ANTSoft release notes'
+          git push origin HEAD:main
