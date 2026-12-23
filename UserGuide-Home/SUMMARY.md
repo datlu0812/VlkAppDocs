@@ -1,3 +1,4 @@
 # Table of contents
 
-* [Giới thiệu tổng quan hệ thống](README.md)
+* [Có gì mới giữa các phiên bản](README.md)
+* [Giới thiệu tổng quan hệ thống](<README (1).md>)
