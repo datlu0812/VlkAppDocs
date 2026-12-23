@@ -5,4 +5,38 @@ icon: burst-new
 
 # Có gì mới giữa các phiên bản
 
-<figure><img src="https://images.unsplash.com/photo-1604151364473-02e3e26124a6?crop=entropy&#x26;cs=srgb&#x26;fm=jpg&#x26;ixid=M3wxOTcwMjR8MHwxfHNlYXJjaHwyfHxjb21pbmdzb29ufGVufDB8fHx8MTc5ODAwODY2N3ww&#x26;ixlib=rb-4.1.0&#x26;q=85" alt=""><figcaption></figcaption></figure>
+## Phiên bản 0.3.2 · 202612.0200 · DEV
+
+22/12/2026 · [Tải xuống](https://github.com/datlu0812/VlkAppDocs/releases/download/antsoft-dev-0.3.2-202612.0200/VLK_Accounting_Setup_0_3_2_202612_0200.exe)
+
+**Báo cáo tài chính theo Thông tư 99/2025**
+
+* Lập thuyết minh B09-DN ngay trong ứng dụng. Trong màn hình báo cáo, chọn Thuyết minh B09 để bổ sung số liệu nguồn, soạn thảo và xem trước.
+* Ứng dụng điền sẵn phần có căn cứ từ sổ, hồ sơ doanh nghiệp và năm trước. Bạn xác nhận từng mục; mục đã xác nhận được đánh dấu lại khi số liệu thay đổi.
+* Xuất B01, B02, B03 và B09 của cả năm trong một lần.
+* Phân loại số liệu nguồn một lần, dùng chung cho cả bốn báo cáo.
+* B01 có thêm chỉ tiêu theo Thông tư 99, xem được theo ngày và không còn tính trùng TK 2147.
+
+**Tiền lương**
+
+* Nạp bảng lương từ tệp, lưu nháp để kiểm tra rồi ghi sổ.
+* Xem bảng lương, chi tiết từng nhân viên và đối chiếu kỳ lương trong menu Tiền lương của Chứng từ tổng hợp.
+* Theo dõi tạm ứng và lương còn phải trả theo từng nhân viên.
+* Thêm bảng thanh toán tiền lương 01-LĐTL, bảng phân bổ 08-LĐTL và chi tiết TK 334.
+* Chỉ tài khoản được cấp quyền mới xem được số liệu lương.
+
+**Thuế GTGT**
+
+* Ghi nhận hóa đơn điều chỉnh giảm thuế cho cả mua vào và bán ra bằng ô Ghi giảm VAT.
+* Bảng kê và tờ khai 01/GTGT tách hàng không chịu thuế khỏi hàng thuế suất 0%. Hãy kiểm tra lại các kỳ có hóa đơn không chịu thuế nhập từ form: số tiền chuyển từ \[29\] sang \[26\], tổng doanh thu và thuế không đổi.
+
+**Nhập liệu và kết chuyển**
+
+* Bước đối chiếu hàng hóa khi nhập chứng từ dễ tìm và lọc hơn, có thể ghi nhớ tên hàng cho lần sau.
+* Chọn đối tác và tài khoản trên chứng từ thuận tiện hơn.
+* Quy tắc kết chuyển tự điền theo mặc định, cho xem trước bút toán và báo khi trùng tài khoản nguồn.
+
+**Sửa lỗi và lưu ý**
+
+* Lưu thông tin công ty không còn xóa ngày thành lập và vốn điều lệ.
+* Bản sao lưu có thêm dữ liệu lương và thuyết minh B09. Tệp sao lưu tạo từ bản này không mở được trên bản cũ hơn, nên hãy cập nhật máy nhận tệp trước.
