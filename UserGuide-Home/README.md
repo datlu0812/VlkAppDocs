@@ -5,6 +5,37 @@ icon: burst-new
 
 # Có gì mới giữa các phiên bản
 
+## Phiên bản 0.3.2 · 202612.0307 · DEV
+
+24/12/2026 · [Tải xuống](https://github.com/datlu0812/VlkAppDocs/releases/download/antsoft-dev-0.3.2-202612.0307/VLK_Accounting_Setup_0_3_2_202612_0307.exe)
+
+**Thông báo**
+
+* Nút Thông báo trên thanh tiêu đề cho biết khi có phiên bản mới và khi cập nhật xong.
+* Ứng dụng tự kiểm tra phiên bản mới mỗi 4 giờ. Nếu ứng dụng không ở phía trước, bạn nhận được thông báo của Windows.
+
+**Cập nhật ứng dụng**
+
+* Cửa sổ tiến trình cho biết bước đang cài và ứng dụng tự mở lại khi cài xong. Bạn sẽ thấy cửa sổ này từ lần cập nhật kế tiếp.
+
+**Phân quyền**
+
+* Vai trò và quyền theo đơn vị được đồng bộ từ máy chủ khi bạn đăng nhập hoặc đổi đơn vị.
+* Nếu không còn xem được số liệu lương, hãy nhờ quản trị viên cấp lại quyền.
+
+**Sửa lỗi**
+
+* Khi nhập sao kê, hóa đơn và bút toán từ tệp, đối tác được lấy đúng theo mã đối tượng đã có. Dòng thiếu liên kết được báo ngay ở bước kiểm tra.
+* Lưu được chứng từ với đối tác mới chỉ có tên.
+* Khi tắt VAT, bạn không còn phải nhập thông tin hóa đơn.
+* Ô mã số thuế để trống khi đối tác không có mã số thuế.
+* Khi đổi đối tác trên hóa đơn, tên, mã số thuế, địa chỉ và người nhận trên phiếu được cập nhật cùng lúc.
+* Bạn không phải đăng nhập lại khi máy chủ tạm thời gián đoạn.
+
+**Trước khi cập nhật**
+
+* Hãy sao lưu dữ liệu. Sau khi cập nhật, phiên bản cũ hơn có thể không mở được dữ liệu trên máy này.
+
 ## Phiên bản 0.3.2 · 202612.0262 · DEV
 
 24/12/2026 · [Tải xuống](https://github.com/datlu0812/VlkAppDocs/releases/download/antsoft-dev-0.3.2-202612.0262/VLK_Accounting_Setup_0_3_2_202612_0262.exe)
