@@ -5,6 +5,23 @@ icon: burst-new
 
 # Có gì mới giữa các phiên bản
 
+## Phiên bản 0.3.2 · 202612.0262 · DEV
+
+24/12/2026 · [Tải xuống](https://github.com/datlu0812/VlkAppDocs/releases/download/antsoft-dev-0.3.2-202612.0262/VLK_Accounting_Setup_0_3_2_202612_0262.exe)
+
+**Báo cáo tài chính**
+
+* Trên báo cáo B01, chọn một chỉ tiêu để xem các tài khoản, đối tượng và số liệu của hai kỳ ngay bên cạnh báo cáo. Bạn có thể mở sổ chi tiết từ dòng tài khoản.
+* Khi lập thuyết minh B09, bạn dễ nhận biết mục đang chọn và phần đang chỉnh sửa.
+
+**Xem và lọc báo cáo**
+
+* Mở bộ lọc từ thanh công cụ. Sau khi bạn áp dụng bộ lọc, cửa sổ lọc tự đóng để dành chỗ cho báo cáo.
+
+**Sửa lỗi**
+
+* Khắc phục lỗi ứng dụng tự đóng khi mở Bảng thanh toán tiền lương (01-LĐTL) hoặc Bảng phân bổ tiền lương và các khoản trích theo lương (08-LĐTL).
+
 ## Phiên bản 0.3.2 · 202612.0200 · DEV
 
 22/12/2026 · [Tải xuống](https://github.com/datlu0812/VlkAppDocs/releases/download/antsoft-dev-0.3.2-202612.0200/VLK_Accounting_Setup_0_3_2_202612_0200.exe)
