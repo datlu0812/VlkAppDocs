@@ -5,6 +5,43 @@ icon: burst-new
 
 # Có gì mới giữa các phiên bản
 
+## Phiên bản 0.3.2 · 202612.0417 · DEV
+
+26/12/2026 · [Tải xuống](https://github.com/datlu0812/VlkAppDocs/releases/download/antsoft-dev-0.3.2-202612.0417/VLK_Accounting_Setup_0_3_2_202612_0417.exe)
+
+**Thuế GTGT**
+
+* Tờ khai 01/GTGT dùng mẫu của Thông tư 89/2026 từ kỳ tháng 10/2026. Các kỳ trước giữ mẫu cũ.
+* Nhập được số lần khai bổ sung trên tờ khai.
+* Thêm ba sổ thuế S61-DN, S62-DN và S63-DN.
+* Hàng bán ra được kê khai theo ngày hóa đơn, hàng mua vào theo kỳ ghi sổ. Ứng dụng nhắc khi hai ngày khác kỳ.
+
+**Sổ kế toán và công nợ**
+
+* Sổ S03a-DN, S03b-DN và S38-DN trình bày theo mẫu của Thông tư 99/2025.
+* Báo cáo chi tiết phải thu, chi tiết phải trả và sổ S31-DN có đủ ngày ghi sổ. Tổng cộng trên bản in và Excel được tính đúng.
+
+**Kho**
+
+* Sổ S10-DN, S11-DN, S12-DN, báo cáo nhập xuất tồn và các phiếu nhập, xuất, chuyển kho theo mẫu của Thông tư 99/2025.
+* Lọc báo cáo kho theo nhóm hàng hóa.
+
+**Chứng từ và tiền lương**
+
+* Khi đánh lại số chứng từ, bạn tìm được loại chứng từ theo mã hoặc tên. Lỗi hiện ngay trong hộp thoại.
+* Bảng phân bổ 08-LDTL có đủ cột và dòng tổng cộng theo mẫu.
+
+**Sửa lỗi**
+
+* Phiếu xuất kho có nhiều tài khoản kho nay được tính giá vốn.
+* Khi thu phóng báo cáo, chữ và cột thay đổi cùng nhau nên số liệu không bị cắt.
+
+**Lưu ý khi cập nhật**
+
+* Hãy sao lưu dữ liệu trước khi cập nhật.
+* Số liệu thuế GTGT của kỳ trước có thể khác tờ khai đã nộp. Hãy đối chiếu trước khi khai bổ sung.
+* Nếu ứng dụng yêu cầu, hãy tính lại giá vốn cho kỳ đang mở.
+
 ## Phiên bản 0.3.2 · 202612.0307 · DEV
 
 24/12/2026 · [Tải xuống](https://github.com/datlu0812/VlkAppDocs/releases/download/antsoft-dev-0.3.2-202612.0307/VLK_Accounting_Setup_0_3_2_202612_0307.exe)
