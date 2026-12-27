@@ -5,6 +5,12 @@ icon: burst-new
 
 # Có gì mới giữa các phiên bản
 
+## Phiên bản 0.3.2 · 202612.0418 · DEV
+
+27/12/2026 · [Tải xuống](https://github.com/datlu0812/VlkAppDocs/releases/download/antsoft-dev-0.3.2-202612.0418/VLK_Accounting_Setup_0_3_2_202612_0418.exe)
+
+Cập nhật phân quyền. Sau khi nâng cấp, vui lòng đăng nhập trực tuyến và chọn từng đơn vị để xác nhận quyền trước khi dùng ngoại tuyến.
+
 ## Phiên bản 0.3.2 · 202612.0417 · DEV
 
 26/12/2026 · [Tải xuống](https://github.com/datlu0812/VlkAppDocs/releases/download/antsoft-dev-0.3.2-202612.0417/VLK_Accounting_Setup_0_3_2_202612_0417.exe)
