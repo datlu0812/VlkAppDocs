@@ -5,6 +5,37 @@ icon: burst-new
 
 # Có gì mới giữa các phiên bản
 
+## Phiên bản 0.3.3 · 202612.0043 · DEV
+
+30/12/2026 · [Tải xuống](https://github.com/datlu0812/VlkAppDocs/releases/download/antsoft-dev-0.3.3-202612.0043/VLK_Accounting_Setup_0_3_3_202612_0043.exe)
+
+**Tài sản cố định và công cụ dụng cụ**
+
+* Kê tài sản ngay trên chứng từ mua, khấu hao và thanh lý.
+* Khi thanh lý, bạn chỉ nhập một lần. Ứng dụng lập đủ hai chứng từ cho phần hao mòn và phần giá trị còn lại.
+* Màn hình Chứng từ TSCĐ, CCDC tập hợp các chứng từ liên quan. Tại đây, bạn có thể trích khấu hao cả tháng thành chứng từ nháp để kiểm tra trước khi ghi sổ.
+* Ghi bộ phận nhận khi mua tài sản, mua hoặc xuất công cụ dụng cụ. Dùng Biên bản giao nhận để chuyển bộ phận hoặc báo hỏng công cụ dụng cụ.
+* Thêm danh mục Bộ phận. Bạn có thể chọn bộ phận cho từng nhân viên.
+
+**Sổ kế toán theo Thông tư 99/2025**
+
+* Thêm sổ tài sản cố định S21-DN, sổ theo dõi tại nơi sử dụng S22-DN và thẻ tài sản cố định S23-DN.
+* Thêm sổ chi tiết tiền vay S34-DN, bán hàng S35-DN và chi phí S36-DN.
+* Tìm tài khoản theo số hoặc tên trong bộ lọc của sổ S03b-DN, S07-DN, S31-DN, S36-DN và S38-DN.
+
+**Sửa lỗi**
+
+* Chạy sổ không còn dừng khi đơn vị đã sửa tài khoản dùng chung. Mỗi tài khoản chỉ hiện một lần trong danh sách.
+* Ghi sổ được chênh lệch kiểm kê kho.
+* Số phiếu thu, chi, nhập và xuất được giữ nguyên sau khi ghi sổ. Bản in dùng đúng số đã lưu.
+* Khi hai người cùng sửa một hồ sơ nhân viên, ứng dụng yêu cầu người lưu sau mở lại hồ sơ.
+
+**Lưu ý khi cập nhật**
+
+* Hãy sao lưu dữ liệu trước khi cập nhật.
+* Bản cũ hơn không mở được tệp sao lưu tạo từ bản này. Hãy cập nhật máy nhận tệp trước.
+* Nếu bạn đang dùng bản 0.3.2 (build 202612.0417) trở về trước, hãy đăng nhập khi có mạng và chọn lại từng đơn vị sau khi cập nhật để dùng tiếp quyền theo vai trò.
+
 ## Phiên bản 0.3.2 · 202612.0418 · DEV
 
 27/12/2026 · [Tải xuống](https://github.com/datlu0812/VlkAppDocs/releases/download/antsoft-dev-0.3.2-202612.0418/VLK_Accounting_Setup_0_3_2_202612_0418.exe)
